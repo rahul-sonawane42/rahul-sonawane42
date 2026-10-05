@@ -1,111 +1,127 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F80ED,100:0b1020&height=210&section=header&text=Rahul%20Sonawane&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Systems%20%C2%B7%20Automation%20%C2%B7%20Open-Source&descSize=18&descAlignY=58" width="100%" alt="Rahul Sonawane" />
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" alt="Waving Hand" />
-  <h1>Rahul Sonawane</h1>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Aspiring+Systems+Software+Engineer;MCA+%40+Savitribai+Phule+Pune+University;Automation+%7C+Open-Source+%7C+Efficiency;Fedora+%7C+Neovim+%7C+Kitty" alt="Typing SVG" />
-  <br>
-  <a href="https://www.linkedin.com/in/rahul-sonawane28/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://instagram.com/rahulsonawane2803"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=620&lines=Aspiring+Systems+Software+Engineer;MCA+%40+Savitribai+Phule+Pune+University;Bridging+low-level+systems+and+modern+web;Fedora+%7C+Neovim+%7C+Kitty" alt="Typing SVG" />
+
+<br><br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-sonawane28/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rahulsonawane2803)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahul-sonawane42)
+
 </div>
 
 <br>
-<img src="https://raw.githubusercontent.com/SanjeetX/SanjeetX/main/animated-divider.gif" width="100%" alt="Animated Divider" />
+
+## &nbsp;`whoami`
+
+```console
+rahul@fedora ~ $ neofetch --mini
+ ┌──────────────────────────────────────────────────────┐
+ │  OS         Fedora Linux                             │
+ │  Editor     Neovim  (heavily customized)             │
+ │  Terminal   Kitty                                    │
+ │  Studying   MCA @ Savitribai Phule Pune University   │
+ │  Focus      systems software · automation · FOSS     │
+ │  Languages  C · C++ · Python                         │
+ │  Off-duty   gaming, solving puzzles                  │
+ └──────────────────────────────────────────────────────┘
+```
+
+> I'm bridging the gap between **low-level system operations** and **modern web interfaces**. My whole workflow lives in the terminal, and I like building tools that make that workflow faster.
+
 <br>
 
-<div align="left">
-  <p>I am an MCA student bridging the gap between low-level system operations and modern web interfaces. My workflow is built entirely around the terminal—daily driving Fedora Linux with a heavily customized Neovim and Kitty setup. When I'm away from the keyboard, I'm usually queuing up for competitive tactical games or making a comforting bowl of Maggi.</p>
-</div>
+## &nbsp;`cat stack.conf`
 
-<br>
-<img src="https://raw.githubusercontent.com/SanjeetX/SanjeetX/main/animated-divider.gif" width="100%" alt="Animated Divider" />
-<br>
-
-<div align="left">
-  <h3>
-    <img src="https://raw.githubusercontent.com/SanjeetX/SanjeetX/main/coding.gif" width="28" alt="Coding Icon" />
-    Technical Arsenal
-  </h3>
-</div>
-
-<table style="width: 100%; border-collapse: collapse; border: none;">
-  <tr style="border: none;">
-    <td width="30%" valign="top" style="border: none;">
-      <b>Languages</b><br><br>
-      <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" /> <br>
-      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" /> <br>
-      <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" /> <br>
-      <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" />
-    </td>
-    <td width="40%" valign="top" style="border: none;">
-      <b>Web & Databases</b><br><br>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-4ea94b?style=flat-square&logo=mongodb&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-    </td>
-    <td width="30%" valign="top" style="border: none;">
-      <b>Data & ML</b><br><br>
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=PyTorch&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/scikit_learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-    </td>
-  </tr>
+<table>
+<tr>
+<td width="25%" align="center"><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=c,cpp,py,latex" alt="C, C++, Python, LaTeX" /></td>
+</tr>
+<tr>
+<td align="center"><b>Web</b></td>
+<td><img src="https://skillicons.dev/icons?i=nextjs,vite,vercel,figma" alt="Next.js, Vite, Vercel, Figma" /></td>
+</tr>
+<tr>
+<td align="center"><b>Databases</b></td>
+<td><img src="https://skillicons.dev/icons?i=postgres,mongodb" alt="PostgreSQL, MongoDB" /></td>
+</tr>
+<tr>
+<td align="center"><b>Data &amp; ML</b></td>
+<td><img src="https://skillicons.dev/icons?i=pytorch,sklearn,pandas,numpy" alt="PyTorch, scikit-learn, Pandas, NumPy" /></td>
+</tr>
+<tr>
+<td align="center"><b>Environment</b></td>
+<td><img src="https://skillicons.dev/icons?i=fedora,linux,neovim,bash" alt="Fedora, Linux, Neovim, Bash" /></td>
+</tr>
 </table>
 
 <br>
-<img src="https://raw.githubusercontent.com/SanjeetX/SanjeetX/main/animated-divider.gif" width="100%" alt="Animated Divider" />
+
+## &nbsp;`ls projects/`
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### AiSH
+A custom shell with robust **background process handling** and **job control**.
+
+`C` &nbsp;`POSIX` &nbsp;`System Calls`
+
+</td>
+<td width="33%" valign="top">
+
+### SPPU ACM Frontend
+Designing and engineering the **frontend architecture** for the university ACM Student Chapter.
+
+`Next.js` &nbsp;`Figma` &nbsp;`UI/UX`
+
+</td>
+<td width="33%" valign="top">
+
+### KD-Tree Physics
+Optimized **particle collision** simulation using **spatial partitioning**.
+
+`Python` &nbsp;`Pygame` &nbsp;`Algorithms`
+
+</td>
+</tr>
+</table>
+
 <br>
 
-<div align="left">
-  <h3>
-    <img src="https://raw.githubusercontent.com/SanjeetX/SanjeetX/main/projects.gif" width="28" alt="Projects Icon" />
-    Active Projects
-  </h3>
-</div>
-
-| Project | Description | Architecture |
-| :--- | :--- | :--- |
-| **AiSH** | Custom shell program with robust background process handling and job control. | `C` `POSIX` `System Calls` |
-| **SPPU ACM Frontend** | Designing and engineering the frontend architecture for the university ACM Student Chapter. | `Next.js` `Figma` `UI/UX` |
-| **KD-Tree Physics** | Implementing optimized particle collision simulations leveraging spatial partitioning. | `Python` `Pygame` `Algorithms` |
-
-<br>
-<img src="https://raw.githubusercontent.com/SanjeetX/SanjeetX/main/animated-divider.gif" width="100%" alt="Animated Divider" />
-<br>
-
-<div align="left">
-  <h3>
-    <img src="https://raw.githubusercontent.com/SanjeetX/SanjeetX/main/graph.gif" width="28" alt="Graph Icon" />
-    GitHub Metrics
-  </h3>
-</div>
+## &nbsp;`git log --stat`
 
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=rahul-sonawane42&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&line_height=28" alt="GitHub Stats" width="48%" />
-  <img src="https://streak-stats.demolab.com/?user=rahul-sonawane42&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
-</div>
-<br>
-<div align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=rahul-sonawane42&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" width="60%" />
-</div>
-<br>
 
-<div align="left">
-  <h3>
-    <img src="https://raw.githubusercontent.com/SanjeetX/SanjeetX/main/awards.gif" width="28" alt="Awards Icon" />
-    Achievements
-  </h3>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=rahul-sonawane42&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&line_height=28">
+  <img src="https://github-readme-stats.shion.dev/api?username=rahul-sonawane42&hide_border=true&include_all_commits=true&count_private=true&line_height=28" alt="GitHub Stats" width="49%" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=rahul-sonawane42&theme=tokyonight&hide_border=true&layout=compact">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=rahul-sonawane42&hide_border=true&layout=compact" alt="Top Languages" width="49%" />
+</picture>
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rahul-sonawane42&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=rahul-sonawane42&theme=tokyonight&hide_border=true">
+  <img src="https://streak-stats.demolab.com/?user=rahul-sonawane42&hide_border=true" alt="GitHub Streak" width="70%" />
+</picture>
 </div>
 
-<br>
-<img src="https://raw.githubusercontent.com/SanjeetX/SanjeetX/main/animated-divider.gif" width="100%" alt="Animated Divider" />
 <br>
 
 <div align="center">
-  <a href="https://visitcount.itsvg.in">
-    <img src="https://komarev.com/ghpvc/?username=rahul-sonawane42&icon=0&color=2F80ED&style=flat-square&logo=github" alt="Profile Views" />
-  </a>
+
+```console
+rahul@fedora ~ $ exit
+```
+
+<img src="https://komarev.com/ghpvc/?username=rahul-sonawane42&icon=0&color=2F80ED&style=flat-square&logo=github" alt="Profile Views" />
+
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F80ED,100:0b1020&height=110&section=footer" width="100%" alt="" />
