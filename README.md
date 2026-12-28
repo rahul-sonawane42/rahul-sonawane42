@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Rahul Sonawane, AI/ML developer, MCA student at Savitribai Phule Pune University">
+<img src="hero.svg" width="100%" alt="Rahul Sonawane, AI/ML developer, MCA student at Savitribai Phule Pune University">
 
 <p align="center">
   <a href="https://portfolio-steel-chi-55.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
@@ -8,11 +8,11 @@
 
 ## Selected work
 
-<a href="https://github.com/rahul-sonawane42/neural-physics"><img src="assets/neural-physics.svg" width="100%" alt="Graph-to-Physics: neural collision engine in PyTorch, 60 FPS with up to 260 particles"></a>
+<a href="https://github.com/rahul-sonawane42/neural-physics"><img src="neural-physics.svg" width="100%" alt="Graph-to-Physics: neural collision engine in PyTorch, 60 FPS with up to 260 particles"></a>
 
-<a href="https://github.com/rahul-sonawane42/canvas-mnist"><img src="assets/canvas-mnist.svg" width="100%" alt="Canvas-to-Matrix: NumPy neural network, 84.77% test accuracy on EMNIST Balanced"></a>
+<a href="https://github.com/rahul-sonawane42/canvas-mnist"><img src="canvas-mnist.svg" width="100%" alt="Canvas-to-Matrix: NumPy neural network, 84.77% test accuracy on EMNIST Balanced"></a>
 
-<a href="https://github.com/rahul-sonawane42/aish"><img src="assets/aish.svg" width="100%" alt="AiSH: Python shell that turns plain English into Linux commands"></a>
+<a href="https://github.com/rahul-sonawane42/aish"><img src="aish.svg" width="100%" alt="AiSH: Python shell that turns plain English into Linux commands"></a>
 
 ## Also building
 
