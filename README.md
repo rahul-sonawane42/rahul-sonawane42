@@ -1,20 +1,20 @@
-<img src="hero.svg" width="100%" alt="Rahul Sonawane, AI/ML developer, MCA student at Savitribai Phule Pune University">
+<picture><source media="(prefers-color-scheme: dark)" srcset="hero.svg"><img src="hero-light.svg" width="100%" alt="Rahul Sonawane, AI/ML developer, MCA student at Savitribai Phule Pune University"></picture>
 
-<p align="center">
+<p>
   <a href="https://portfolio-steel-chi-55.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/rahul-sonawane28"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:rahulsonawane280305@gmail.com"><b>Email</b></a>
 </p>
 
-<img src="terminal.svg" width="100%" alt="Terminal introducing Rahul and his projects">
+<picture><source media="(prefers-color-scheme: dark)" srcset="terminal.svg"><img src="terminal-light.svg" width="100%" alt="Terminal introducing Rahul and his projects"></picture>
 
 ## Selected work
 
-<a href="https://github.com/rahul-sonawane42/neural-physics"><img src="neural-physics.svg" width="100%" alt="Graph-to-Physics: neural collision engine in PyTorch, 60 FPS with up to 260 particles"></a>
+<a href="https://github.com/rahul-sonawane42/neural-physics"><picture><source media="(prefers-color-scheme: dark)" srcset="neural-physics.svg"><img src="neural-physics-light.svg" width="100%" alt="Graph-to-Physics: neural collision engine in PyTorch, 60 FPS with up to 260 particles"></picture></a>
 
-<a href="https://github.com/rahul-sonawane42/canvas-mnist"><img src="canvas-mnist.svg" width="100%" alt="Canvas-to-Matrix: NumPy neural network, 84.77% test accuracy on EMNIST Balanced"></a>
+<a href="https://github.com/rahul-sonawane42/canvas-mnist"><picture><source media="(prefers-color-scheme: dark)" srcset="canvas-mnist.svg"><img src="canvas-mnist-light.svg" width="100%" alt="Canvas-to-Matrix: NumPy neural network, 84.77% test accuracy on EMNIST Balanced"></picture></a>
 
-<a href="https://github.com/rahul-sonawane42/aish"><img src="aish.svg" width="100%" alt="AiSH: Python shell that turns plain English into Linux commands"></a>
+<a href="https://github.com/rahul-sonawane42/aish"><picture><source media="(prefers-color-scheme: dark)" srcset="aish.svg"><img src="aish-light.svg" width="100%" alt="AiSH: Python shell that turns plain English into Linux commands"></picture></a>
 
 ## Also building
 
@@ -26,7 +26,7 @@
 
 ## Toolbox
 
-<img src="stack.svg" width="100%" alt="Python, C++, C, Assembly, PyTorch, GNNs, PINNs, NumPy, OpenCV, Gemini API, Linux, Git, PostgreSQL, MySQL, MongoDB">
+<picture><source media="(prefers-color-scheme: dark)" srcset="stack.svg"><img src="stack-light.svg" width="100%" alt="Python, C++, C, Assembly, PyTorch, GNNs, PINNs, NumPy, OpenCV, Gemini API, Linux, Git, PostgreSQL, MySQL, MongoDB"></picture>
 
 ## Background
 
