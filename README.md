@@ -6,6 +6,8 @@
   <a href="mailto:rahulsonawane280305@gmail.com"><b>Email</b></a>
 </p>
 
+<img src="terminal.svg" width="100%" alt="Terminal introducing Rahul and his projects">
+
 ## Selected work
 
 <a href="https://github.com/rahul-sonawane42/neural-physics"><img src="neural-physics.svg" width="100%" alt="Graph-to-Physics: neural collision engine in PyTorch, 60 FPS with up to 260 particles"></a>
@@ -24,12 +26,7 @@
 
 ## Toolbox
 
-| Area | Tools |
-|:--|:--|
-| **Languages** | Python · C++ · C · Assembly |
-| **AI / ML** | PyTorch · Graph Neural Networks · PINNs · NumPy · OpenCV · Gemini API |
-| **Systems** | Linux · Git · Multithreading |
-| **Databases** | PostgreSQL · MySQL · MongoDB |
+<img src="stack.svg" width="100%" alt="Python, C++, C, Assembly, PyTorch, GNNs, PINNs, NumPy, OpenCV, Gemini API, Linux, Git, PostgreSQL, MySQL, MongoDB">
 
 ## Background
 
@@ -37,3 +34,10 @@
 - **MCA**, Savitribai Phule Pune University · expected 2027 · 8.56 CGPA
 - **BSc Computer Science**, KC College, Mumbai · 2022–2025 · 9.95 CGPA
 - **Head of Accounts**, FIESTRON tech fest (500+ participants)
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahul-sonawane42/rahul-sonawane42/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/rahul-sonawane42/rahul-sonawane42/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
+</picture>
