@@ -45,3 +45,10 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahul-sonawane42/rahul-sonawane42/output/snake-dark.svg">
   <img src="https://raw.githubusercontent.com/rahul-sonawane42/rahul-sonawane42/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
 </picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg"><img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D graph of my GitHub contributions"></picture>
+
+## Recent activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
