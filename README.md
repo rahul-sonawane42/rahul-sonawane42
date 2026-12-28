@@ -8,6 +8,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="terminal.svg"><img src="terminal-light.svg" width="100%" alt="Terminal introducing Rahul and his projects"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="reading.svg"><img src="reading-light.svg" width="100%" alt="A neural network reading the letters R A H U L with its confidence for each"></picture>
+
 ## Selected work
 
 <a href="https://github.com/rahul-sonawane42/neural-physics"><picture><source media="(prefers-color-scheme: dark)" srcset="neural-physics.svg"><img src="neural-physics-light.svg" width="100%" alt="Graph-to-Physics: neural collision engine in PyTorch, 60 FPS with up to 260 particles"></picture></a>
@@ -34,6 +36,8 @@
 - **MCA**, Savitribai Phule Pune University · expected 2027 · 8.56 CGPA
 - **BSc Computer Science**, KC College, Mumbai · 2022–2025 · 9.95 CGPA
 - **Head of Accounts**, FIESTRON tech fest (500+ participants)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="particles.svg"><img src="particles-light.svg" width="100%" alt="Simulation of particles colliding"></picture>
 
 ## Contributions
 
